@@ -6,6 +6,6 @@ but I added an additional feature (view history popup)
 
 Removed some userscript-isms, and shows popup for history for mobile users
 
-- [Chrome Install](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
+- [Chrome Install Documentation](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 
-- [Firefox Install](https://extensionworkshop.com/documentation/publish/install-self-distributed/)
+- [Firefox Install Documentation](https://extensionworkshop.com/documentation/publish/install-self-distributed/)
