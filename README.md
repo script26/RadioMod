@@ -9,3 +9,5 @@ Removed some userscript-isms, and shows popup for history for mobile users
 - [Chrome Install Documentation](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 
 - [Firefox Install Documentation](https://extensionworkshop.com/documentation/publish/install-self-distributed/)
+
+![Screenshot](/images/Screenshot.png)
