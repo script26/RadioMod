@@ -26,6 +26,14 @@
 			"run_at": "document_start"
         }
     ],
+	"browser_specific_settings": {
+    	"gecko": {
+      		"id": "borderify@mozilla.org",
+      		"data_collection_permissions": {
+        		"required": ["none"]
+    		}
+    	}
+	},
     "icons": {
         "16": "favicon-144.png",
 		"32": "favicon-144.png",
