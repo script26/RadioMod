@@ -449,6 +449,7 @@
 	async function getCookie() {
 		const result = await browser.storage.local.get(["key"]);
 		console.log("Value is ", result.key);
+		if (!result.key) return [];
 		return result.key;
 	}
 
