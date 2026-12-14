@@ -1,8 +1,8 @@
 {
-    "manifest_version": 3,
-    "name": "Accuradio Extension",
-    "version": "1.0",
-    "description": "Accuradio Plus.",
+	"manifest_version": 3,
+	"name": "Accuradio Extension",
+	"version": "1.0",
+	"description": "Accuradio Plus.",
 	"host_permissions": [
 		"https://accuradio.com/",
 		"https://www.accuradio.com/"
@@ -16,27 +16,25 @@
 			"19": "favicon-144.png"
 		}
 	},
-    "content_scripts": [
-        {
-	      	"matches": [
+	"content_scripts": [
+		{
+			"matches": [
 				"https://accuradio.com/",
 				"https://www.accuradio.com/"
 			],
 			"js": ["content.js"],
 			"run_at": "document_start"
-        }
-    ],
+		}
+	],
 	"browser_specific_settings": {
-    	"gecko": {
-      		"id": "borderify@mozilla.org",
-      		"data_collection_permissions": {
-        		"required": ["none"]
-    		}
-    	}
+		"gecko": {
+			"id": "borderify@mozilla.org",
+			"data_collection_permissions": {
+				"required": ["none"]
+			}
+		}
 	},
-    "icons": {
-        "16": "favicon-144.png",
-		"32": "favicon-144.png",
-		"64": "favicon-144.png"
-    }
+	"icons": {
+		"144": "favicon-144.png"
+	}
 }
